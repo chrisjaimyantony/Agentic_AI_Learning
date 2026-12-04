@@ -1,0 +1,76 @@
+[
+  {
+    "case": "Single function",
+    "query": "Calculate the average of 70, 80 and 90 out of 100.",
+    "status": "completed",
+    "answer": "The arithmetic mean of the three marks (70,\u202f80,\u202f90) out of 100 is **80**.",
+    "trace": [
+      {
+        "tool": "calculate_mean",
+        "arguments": "{\"marks\": [70, 80, 90]}",
+        "ok": true,
+        "result": {
+          "average_marks": 80,
+          "subjects_count": 3
+        }
+      }
+    ]
+  },
+  {
+    "case": "Multiple functions",
+    "query": "My marks in Python, Statistics and Machine Learning are 85, 65 and 90. Calculate my average and identify my weakest subject.",
+    "status": "completed",
+    "answer": "**Average:** **80\u202f%** (out of 100)  \n\n**Weakest subject:** **Statistics** \u2013 you scored **65\u202f%**, which is **15\u202fpercentage points** below the class average of 80\u202f%.\n\n**Study suggestion:**  \nFocus on the core concepts that typically weigh heavily in Statistics courses (e.g., descriptive statistics, probability distributions, hypothesis testing). Spend a short, focused session each day working through practice problems and reviewing the underlying formulas; this targeted practice often helps raise the score quickly.",
+    "trace": [
+      {
+        "tool": "calculate_mean",
+        "arguments": "{\"marks\": [85, 65, 90]}",
+        "ok": true,
+        "result": {
+          "average_marks": 80,
+          "subjects_count": 3
+        }
+      },
+      {
+        "tool": "identify_weak_subject",
+        "arguments": "{\"subjects\": [\"Python\", \"Statistics\", \"Machine Learning\"], \"marks\": [85, 65, 90]}",
+        "ok": true,
+        "result": {
+          "weakest_subjects": [
+            "Statistics"
+          ],
+          "lowest_marks": 65,
+          "gap_from_average": 15
+        }
+      }
+    ]
+  },
+  {
+    "case": "Invalid input",
+    "query": "Calculate the average of 85, 120 and -5 out of 100.",
+    "status": "completed",
+    "answer": "The marks you provided include a value (120) that exceeds the maximum of 100, which is not allowed for calculations \u201cout of 100.\u201d  \n\n**Error:** Marks cannot exceed 100.  \n\nPlease provide three marks that are each between 0 and 100 (inclusive), and I\u2019ll be happy to calculate the average for you.",
+    "trace": [
+      {
+        "tool": "calculate_mean",
+        "arguments": "{\"marks\": [85, 120, -5]}",
+        "ok": false,
+        "error": "Marks cannot exceed 100."
+      }
+    ]
+  },
+  {
+    "case": "Missing information",
+    "query": "What is my weakest subject?",
+    "status": "completed",
+    "answer": "I\u2019ll need the list of your subjects and the marks you\u2019ve received for each (and, if applicable, the maximum possible mark for each) in order to determine which subject is your weakest. Could you please provide that information?",
+    "trace": []
+  },
+  {
+    "case": "Outside scope",
+    "query": "Who won the football World Cup?",
+    "status": "completed",
+    "answer": "I\u2019m sorry, but I\u2019m only able to help with academic\u2011performance tasks such as calculating marks, percentages, identifying weak subjects, and creating recovery plans. I don\u2019t have information about football or the World Cup, and I\u2019m not able to answer unrelated questions. If you have any student\u2011mark data you\u2019d like me to work with, just let me know!",
+    "trace": []
+  }
+]
