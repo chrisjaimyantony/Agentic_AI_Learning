@@ -1,0 +1,9 @@
+Students: 6
+Subject averages:
+  math: 56.00
+  science: 71.00
+  english: 72.67
+Performance bands:
+  Needs support: 1
+  On track: 2
+  Distinction: 3
