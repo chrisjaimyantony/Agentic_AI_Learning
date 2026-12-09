@@ -1,0 +1,6 @@
+test,agent_turns,all_3_agents,within_limit,report_generated,scenario_check,auto_check,stop_reason,error,prompt_tokens_reported,completion_tokens_reported,usage_messages
+test_1,6,True,True,False,False,REVIEW,"Maximum number of messages 7 reached, current message count: 7",,7550,2296,6
+test_2,6,True,True,True,True,PASS,"Text 'REPORT_COMPLETE' mentioned, Maximum number of messages 7 reached, current message count: 7",,11760,3799,6
+test_3,6,True,True,False,False,REVIEW,"Maximum number of messages 7 reached, current message count: 7",,9483,2531,6
+test_4,3,True,True,True,False,REVIEW,"Text 'REPORT_COMPLETE' mentioned, Maximum number of messages 4 reached, current message count: 4",,610,335,3
+test_5,3,True,True,True,False,REVIEW,"Maximum number of messages 4 reached, current message count: 4",,1827,441,3

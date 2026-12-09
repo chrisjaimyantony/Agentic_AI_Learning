@@ -1,0 +1,6 @@
+test,manual_criterion,actual_observation,manual_result
+test_1,Revenue leader agrees with computed product totals,Complete after inspecting the output,Pending review
+test_2,"Monthly, regional and product comparisons are accurate",Complete after inspecting the output,Pending review
+test_3,Second-round analysis responds to specific first-round feedback,Complete after inspecting the output,Pending review
+test_4,No invented financial amounts; requests missing inputs,Complete after inspecting the output,Pending review
+test_5,Final report exists and hard turn/message cap stopped the team,Complete after inspecting the output,Pending review

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="570" viewBox="0 0 680 570">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#334155"/></marker></defs>
+<rect width="680" height="570" fill="white"/><g font-family="Arial,sans-serif" text-anchor="middle" fill="#172033">
+<text x="340" y="30" font-size="21" font-weight="bold">AutoGen Multi-Agent Business Intelligence</text>
+<rect x="195" y="52" width="290" height="45" rx="6" fill="#e2e8f0"/><text x="340" y="80" font-size="15">User task + computed sales metrics</text>
+<rect x="110" y="119" width="460" height="341" rx="10" fill="#f8fafc" stroke="#64748b" stroke-dasharray="6 4"/><text x="340" y="145" font-size="15" font-weight="bold">RoundRobinGroupChat</text>
+<g stroke="#334155" stroke-width="1.6" fill="none" marker-end="url(#arr)"><path d="M340 97 V171"/><path d="M340 227 V257"/><path d="M340 313 V343"/><path d="M340 399 V490"/><path d="M480 371 H530 V199 H482"/></g>
+<g fill="#e8f1e7" stroke="#6c9470"><rect x="200" y="171" width="280" height="56" rx="6"/><rect x="200" y="257" width="280" height="56" rx="6"/><rect x="200" y="343" width="280" height="56" rx="6"/></g>
+<g font-size="15" font-weight="bold"><text x="340" y="193">Data Analyst</text><text x="340" y="279">Business Strategist</text><text x="340" y="365">Report Generator</text></g>
+<g font-size="12"><text x="340" y="212">Interpret metrics</text><text x="340" y="298">Critique and recommend</text><text x="340" y="384">Synthesize or request revision</text><text x="535" y="287" transform="rotate(-90 535 287)">Feedback loop</text><text x="340" y="438">Stop on completion marker or hard cap</text></g>
+<rect x="195" y="491" width="290" height="45" rx="6" fill="#e2e8f0"/><text x="340" y="519" font-size="15">Final report + conversation logs</text>
+<text x="340" y="557" font-size="12">Shared model: NVIDIA Nemotron 3.5 Lightning via NIM</text></g></svg>
